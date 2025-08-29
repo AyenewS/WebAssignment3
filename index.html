@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Basics & Box Model Assignment</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Web Development Assignment 3: CSS Basics Assignment</h1>
+        <p>Practicing the Box Model with margins, padding, and borders</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#section1">Introduction</a></li>
+            <li><a href="#section2">Styled Boxes</a></li>
+            <li><a href="#section3">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="section1" class="box">
+            <h2>Introduction</h2>
+            <p>
+                This page demonstrates how CSS styling and the Box Model affect layout.
+                Each section is styled with margin, padding, and border to show spacing clearly.
+            </p>
+        </section>
+
+        <section id="section2" class="box">
+            <h2>Styled Boxes</h2>
+            <div class="card">
+                <h3>Card 1</h3>
+                <p>This box has padding, a border, and margin applied.</p>
+            </div>
+            <div class="card">
+                <h3>Card 2</h3>
+                <p>The Box Model defines how content, padding, border, and margin interact.</p>
+            </div>
+            <div class="card">
+                <h3>Card 3</h3>
+                <p>Layout change testing section.</p>
+            </div>
+        </section>
+
+        <section id="section3" class="box">
+            <h2>Contact</h2>
+            <form>
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name">
+
+                <label for="message">Message:</label>
+                <textarea id="message" name="message"></textarea>
+
+                <button type="submit">Send</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Visit Ethiopia</p>
+    </footer>
+</body>
+</html>
